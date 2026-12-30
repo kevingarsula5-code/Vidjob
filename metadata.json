@@ -1,0 +1,6 @@
+{
+  "name": "vidjob",
+  "description": "Watch videos together, chat and video call friends in real time, and discover or apply to jobs.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
